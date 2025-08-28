@@ -31,12 +31,3 @@ function openPopup(component){
 function closePopup(){
     popup.style.display = 'none';
 }
-
-// دالة لتشغيل الفيديو عند الضغط على الزر
-function playVideo(component){
-    const videoDiv = document.getElementById(component + '-video');
-    videoDiv.innerHTML = `<video controls width="100%" autoplay>
-                            <source src="videos/${component}.mp4" type="video/mp4">
-                            متصفحك لا يدعم الفيديو - Your browser does not support the video tag.
-                          </video>`;
-}
